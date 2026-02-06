@@ -1,0 +1,49 @@
+#applicant-scraper-overlay {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: white;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  padding: 15px;
+  z-index: 999999;
+  border-radius: 8px;
+  font-family: sans-serif;
+  width: 250px;
+}
+
+#applicant-scraper-overlay h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.scraper-btn {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 5px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.scraper-btn:hover {
+  background-color: #0056b3;
+}
+
+.scraper-btn.secondary {
+  background-color: #6c757d;
+}
+
+.scraper-btn.secondary:hover {
+  background-color: #545b62;
+}
+
+#scraper-status {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #666;
+}
